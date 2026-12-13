@@ -29,6 +29,7 @@ setup(
             'flight_primitives = mission_manager.flight_primitives:main',
             'qr_scan_mission_node = mission_manager.qr_scan_mission_node:main',
             'takeoff_test = mission_manager.takeoff_test:main',
+            'goto_test = mission_manager.goto_test:main',
             'arena_search_mission = mission_manager.arena_search_mission:main',
             'payload_drop_mission = mission_manager.payload_drop_mission:main',
             'bcd_sweep_mission = mission_manager.bcd_sweep_mission:main',
